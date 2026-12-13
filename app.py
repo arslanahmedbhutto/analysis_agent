@@ -33,8 +33,6 @@ except ImportError:
 
 from report_generator import generate_executive_html_report
 
-import utils.transport
-import utils.session
 # Set page configuration
 st.set_page_config(
     page_title="InsightAgent AI | Autonomous Data Analyst",
